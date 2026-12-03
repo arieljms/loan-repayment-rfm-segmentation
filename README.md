@@ -74,7 +74,7 @@ Grafik lain ada di [`outputs/`](outputs/), beserta contoh hasil segmentasi 100 b
 
 ## Resume Bullet Point
 
-> Built an RFM segmentation of 1,818 active microfinance loans from 42K+ installment payments using Python (pandas, scikit-learn); replaced retail-style recency quintiles (93.5% of the worst-scored loans were already repaid) with payment-cycle buckets, and validated 4 segments out-of-time: 1.5% vs 90.0% problem rate one year later (60x), with 92.5% of delinquent loans concentrated in 13.8% of customers.
+> Membangun segmentasi RFM untuk 1.818 pinjaman microfinance aktif dari 42.144 pembayaran cicilan dengan Python (pandas, scikit-learn): mengganti kuintil recency ala ritel (93,5% pinjaman dengan skor terburuk ternyata sudah lunas) dengan ambang berbasis siklus cicilan (30/90 hari), lalu memvalidasi 4 segmen secara out-of-time: 1,5% vs 90,0% pinjaman berakhir bermasalah setahun kemudian (60,4 kali), dengan 92,5% pinjaman delinquent terkonsentrasi di 13,8% nasabah aktif.
 
 ## Cara Menjalankan Ulang
 
