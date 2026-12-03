@@ -1,0 +1,101 @@
+loan_id,country,sector,partner_id,recency_hari,frequency,monetary_usd,skor_R,skor_F,skor_M,skor_FM,segmen,sisa_usd,delinquent
+137988,Philippines,Retail,123,1,18,104.5,3,5,2,3.5,Lancar Mapan,20.5,False
+100662,Lebanon,Food,77,1,8,1100.0,3,4,5,4.5,Lancar Mapan,100.0,False
+139494,Bolivia,Transportation,110,2,10,343.33,3,4,4,4.0,Lancar Mapan,231.67,False
+130623,Philippines,Retail,123,4,22,215.8,3,5,3,4.0,Lancar Mapan,9.2,False
+108276,Kenya,Retail,133,1,6,748.88,3,3,5,4.0,Lancar Mapan,176.12,False
+64444,Cambodia,Education,61,8,15,437.55,3,5,4,4.5,Lancar Mapan,262.45,False
+142511,Philippines,Food,136,2,13,92.31,3,5,2,3.5,Lancar Mapan,57.69,False
+95761,Azerbaijan,Food,56,5,8,573.69,3,4,5,4.5,Lancar Mapan,626.31,False
+147395,Philippines,Retail,128,4,12,105.0,3,5,2,3.5,Lancar Mapan,70.0,False
+141860,Samoa,Food,15,1,14,98.06,3,5,2,3.5,Lancar Mapan,201.94,False
+64517,Cambodia,Agriculture,61,8,15,375.0,3,5,4,4.5,Lancar Mapan,25.0,False
+141014,Liberia,Services,141,4,13,264.71,3,5,3,4.0,Lancar Mapan,35.29,False
+122234,El Salvador,Retail,81,26,5,333.35,3,3,4,3.5,Lancar Mapan,466.65,False
+69651,Cambodia,Food,109,1,14,388.92,3,5,4,4.5,Lancar Mapan,111.08,False
+93218,Cambodia,Agriculture,109,1,9,312.5,3,4,3,3.5,Lancar Mapan,62.5,False
+97559,Cambodia,Transportation,109,1,9,250.2,3,4,3,3.5,Lancar Mapan,249.8,False
+100765,Azerbaijan,Agriculture,56,14,7,494.39,3,3,4,3.5,Lancar Mapan,705.61,False
+101492,Tanzania,Retail,90,2,8,366.64,3,4,4,4.0,Lancar Mapan,183.36,False
+71260,Afghanistan,Retail,34,22,13,568.75,3,5,5,5.0,Lancar Mapan,481.25,False
+139405,Uganda,Retail,84,5,3,2060.0,3,2,5,3.5,Lancar Mapan,515.0,False
+89322,Nicaragua,Housing,98,1,9,227.08,3,4,3,3.5,Lancar Mapan,72.92,False
+91586,Afghanistan,Retail,34,26,10,895.9,3,4,5,4.5,Lancar Mapan,179.1,False
+122482,Ghana,Food,88,23,5,395.85,3,3,4,3.5,Lancar Mapan,79.15,False
+84791,Cambodia,Food,9,21,11,638.0,3,4,5,4.5,Lancar Mapan,62.0,False
+86792,Bolivia,Transportation,48,5,11,458.37,3,4,4,4.0,Lancar Mapan,41.63,False
+108617,Senegal,Food,108,22,6,112.5,3,3,2,2.5,Lancar Awal,112.5,False
+136550,South Sudan,Retail,107,4,17,77.92,3,5,1,3.0,Lancar Awal,147.08,False
+140816,South Sudan,Food,107,1,6,138.45,3,3,2,2.5,Lancar Awal,311.55,False
+140827,Nigeria,Food,20,21,3,206.25,3,2,3,2.5,Lancar Awal,343.75,False
+156324,Benin,Food,104,1,1,27.5,3,1,1,1.0,Lancar Awal,247.5,False
+134905,Kenya,Retail,142,2,6,131.25,3,3,2,2.5,Lancar Awal,393.75,False
+140809,South Sudan,Food,107,1,4,138.44,3,2,2,2.0,Lancar Awal,311.56,False
+155287,Uganda,Agriculture,112,1,5,206.25,3,3,3,3.0,Lancar Awal,343.75,False
+143806,Cambodia,Transportation,9,28,2,134.0,3,1,2,1.5,Lancar Awal,1066.0,False
+136323,El Salvador,Construction,81,2,3,155.56,3,2,2,2.0,Lancar Awal,544.44,False
+140495,Nigeria,Food,20,1,3,275.0,3,2,3,2.5,Lancar Awal,275.0,False
+140782,Nepal,Services,62,17,3,37.5,3,2,1,1.5,Lancar Awal,112.5,False
+118935,Togo,Retail,111,6,6,168.48,3,3,2,2.5,Lancar Awal,156.52,False
+131041,Cambodia,Agriculture,109,1,4,41.7,3,2,1,1.5,Lancar Awal,83.3,False
+112213,Senegal,Retail,108,27,6,135.0,3,3,2,2.5,Lancar Awal,90.0,False
+154577,Peru,Services,72,12,1,175.0,3,1,2,1.5,Lancar Awal,350.0,False
+163038,Philippines,Food,136,1,1,10.22,3,1,1,1.0,Lancar Awal,64.78,False
+108389,Togo,Food,22,21,6,292.31,3,3,3,3.0,Lancar Awal,432.69,False
+131057,Nigeria,Food,20,8,5,250.0,3,3,3,3.0,Lancar Awal,150.0,False
+130612,Cambodia,Food,9,21,4,200.0,3,2,3,2.5,Lancar Awal,300.0,False
+123275,Ghana,Food,88,14,5,263.9,3,3,3,3.0,Lancar Awal,211.1,False
+117479,Mongolia,Food,116,1,6,254.71,3,3,3,3.0,Lancar Awal,170.29,False
+148019,Sierra Leone,Education,57,23,2,61.11,3,1,1,1.0,Lancar Awal,213.89,False
+144944,Nigeria,Food,20,25,2,137.5,3,1,2,1.5,Lancar Awal,412.5,False
+147692,Senegal,Food,108,23,2,58.33,3,1,1,1.0,Lancar Awal,291.67,False
+102330,Mexico,Services,18,32,7,452.06,2,3,4,3.5,Telat,322.94,False
+145707,Philippines,Food,126,62,1,146.97,2,1,2,1.5,Telat,28.03,False
+120101,Pakistan,Clothing,60,62,2,252.83,2,1,3,2.0,Telat,672.17,True
+108044,Viet Nam,Services,67,39,30,510.0,2,5,4,4.5,Telat,340.0,True
+115755,Philippines,Food,136,62,4,28.18,2,2,1,1.5,Telat,96.82,True
+101233,Philippines,Arts,124,62,6,80.0,2,3,1,2.0,Telat,45.0,True
+92462,Pakistan,Arts,60,62,7,751.73,2,3,5,4.0,Telat,423.27,True
+115008,Pakistan,Entertainment,60,62,4,409.16,2,2,4,3.0,Telat,715.84,True
+126184,Ghana,Food,91,37,3,137.51,2,2,2,2.0,Telat,137.49,False
+92852,Pakistan,Transportation,60,62,7,497.27,2,3,4,3.5,Telat,277.73,True
+144637,Ghana,Clothing,91,42,1,58.33,2,1,1,1.0,Telat,291.67,False
+146462,Kenya,Transportation,133,62,1,878.36,2,1,5,3.0,Telat,196.64,False
+134802,Senegal,Retail,108,31,3,87.5,2,2,1,1.5,Telat,262.5,False
+80277,Viet Nam,Food,67,39,13,576.0,2,5,5,5.0,Telat,24.0,True
+148361,Philippines,Food,126,32,1,67.73,2,1,1,1.0,Telat,32.27,False
+111720,Nicaragua,Services,74,32,6,381.92,2,3,4,3.5,Telat,168.08,False
+79830,Viet Nam,Food,67,43,14,540.0,2,5,5,5.0,Telat,60.0,True
+134473,Kenya,Retail,133,62,2,163.41,2,1,2,1.5,Telat,36.59,False
+146223,Ghana,Clothing,91,38,1,83.34,2,1,1,1.0,Telat,416.66,False
+107447,Ghana,Food,91,56,5,312.5,2,3,3,3.0,Telat,62.5,False
+88783,Viet Nam,Food,67,37,43,506.0,2,5,4,4.5,Telat,69.0,False
+120454,Viet Nam,Food,67,37,21,357.0,2,5,4,4.5,Telat,493.0,False
+107791,Viet Nam,Agriculture,67,38,30,720.0,2,5,5,5.0,Telat,405.0,False
+118005,Ghana,Arts,91,50,4,366.64,2,2,4,3.0,Telat,183.36,False
+105561,Tajikistan,Agriculture,47,39,7,227.5,2,3,3,3.0,Telat,97.5,False
+61410,Tanzania,Food,102,262,7,367.49,1,3,4,3.5,Menunggak,157.51,True
+108494,Pakistan,Construction,60,93,5,431.69,1,3,4,3.5,Menunggak,618.31,True
+62576,Tanzania,Retail,102,262,7,157.5,1,3,2,2.5,Menunggak,67.5,True
+45060,Tanzania,Clothing,102,286,9,742.5,1,4,5,4.5,Menunggak,82.5,True
+51716,Nicaragua,Retail,76,154,10,645.82,1,4,5,4.5,Menunggak,129.18,True
+71246,Tanzania,Food,102,270,5,162.49,1,3,2,2.5,Menunggak,162.51,True
+93077,Pakistan,Agriculture,60,93,6,375.9,1,3,4,3.5,Menunggak,324.1,True
+59201,Tanzania,Clothing,102,263,7,350.0,1,3,4,3.5,Menunggak,150.0,True
+75327,Pakistan,Retail,60,93,10,713.42,1,4,5,4.5,Menunggak,111.58,True
+71349,Tanzania,Food,102,266,5,200.0,1,3,3,3.0,Menunggak,200.0,True
+81256,Pakistan,Clothing,60,123,8,871.79,1,4,5,4.5,Menunggak,403.21,True
+67373,Tanzania,Clothing,102,262,6,314.99,1,3,4,3.5,Menunggak,210.01,True
+97080,Pakistan,Food,60,93,6,226.27,1,3,3,3.0,Menunggak,223.73,True
+62401,Tanzania,Retail,102,293,6,165.0,1,3,2,2.5,Menunggak,110.0,True
+76229,Pakistan,Agriculture,60,93,10,1082.61,1,4,5,4.5,Menunggak,167.39,True
+64052,Tanzania,Retail,102,283,6,900.0,1,3,5,4.0,Menunggak,600.0,True
+47678,Tanzania,Retail,102,268,9,494.99,1,4,4,4.0,Menunggak,55.01,True
+86326,Nigeria,Services,20,93,7,506.26,1,3,4,3.5,Menunggak,168.74,True
+67371,Tanzania,Services,102,284,5,87.5,1,3,1,2.0,Menunggak,87.5,True
+63961,Tanzania,Clothing,102,286,6,315.0,1,3,4,3.5,Menunggak,210.0,True
+67828,Mexico,Retail,16,283,5,458.35,1,3,4,3.5,Menunggak,91.65,True
+78256,Guatemala,Food,97,274,2,358.33,1,1,4,2.5,Menunggak,716.67,True
+63372,Tanzania,Retail,102,290,6,210.0,1,3,3,3.0,Menunggak,140.0,True
+112477,Pakistan,Food,60,93,4,160.41,1,2,2,2.0,Menunggak,339.59,True
+93704,Pakistan,Services,60,93,6,450.59,1,3,4,3.5,Menunggak,374.41,True
